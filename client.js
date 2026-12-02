@@ -1,5 +1,5 @@
 window.__ModuleLoader__.load({
-  id: '@local/dsh-reply-suite',
+  id: 'dsh-reply-suite',
   factory: (require) => {
     const React = require('react')
     const h = React.createElement

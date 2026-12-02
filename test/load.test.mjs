@@ -17,7 +17,7 @@ test('three rows export one bundle: observer, manual panel and stream observer',
   assert.equal(guard.name, 'loop-guard')
   for (const mod of [main, yubagu, guard]) assert.equal(typeof mod.apply, 'function')
   const pkg = JSON.parse(readFileSync(join(root, 'package.json'), 'utf8'))
-  assert.equal(pkg.name, '@local/dsh-reply-suite')
+  assert.equal(pkg.name, 'dsh-reply-suite')
   assert.ok(['.', './yubagu', './loop-guard', './client', './package.json', './locale/*.json', './icon'].every(key => key in pkg.exports), JSON.stringify(pkg.exports))
 })
 

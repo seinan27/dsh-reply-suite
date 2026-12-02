@@ -1,7 +1,7 @@
 - insert:
     - id: reply-quality
-      name: '@local/dsh-reply-suite'
+      name: 'dsh-reply-suite'
     - id: yubagu-panel
-      name: '@local/dsh-reply-suite/yubagu'
+      name: 'dsh-reply-suite/yubagu'
     - id: loop-guard
-      name: '@local/dsh-reply-suite/loop-guard'
+      name: 'dsh-reply-suite/loop-guard'

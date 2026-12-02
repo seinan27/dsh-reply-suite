@@ -1,7 +1,6 @@
 {
-  "name": "@local/dsh-reply-suite",
+  "name": "dsh-reply-suite",
   "version": "1.0.0",
-  "private": true,
   "type": "module",
   "main": "./lib/index.js",
   "scripts": {

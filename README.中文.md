@@ -44,6 +44,12 @@
 1. **应用内**：设置 → 插件 → 添加插件，选这个文件夹。
 2. **命令行**：`install.cmd`（Windows，自动探测安装目录，或把 DSH 安装目录作为第一个参数）；macOS / Linux 用 `./install.sh <dsh 路径>`。
 
+也可以直接从 GitHub 装，钉在 tag 上，不会跟着 `main` 漂：
+
+```bash
+dsh plugin --profile <profile> add 'github:seinan27/dsh-reply-suite#v1.0.0'
+```
+
 装完重载或重启应用，在插件页启用 `dsh-reply-suite`。整包默认三行全开；只要其中一项，用对应单行 zip 或禁用另外两行。
 
 ## 数据与 API

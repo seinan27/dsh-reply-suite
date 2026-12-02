@@ -44,6 +44,12 @@ Either way works:
 1. **In the app**: Settings → Plugins → Add plugin, then pick this folder.
 2. **Command line**: `install.cmd` on Windows (it detects the install directory, or pass the DSH install directory as the first argument); on macOS / Linux use `./install.sh <dsh path>`.
 
+Or install straight from GitHub, pinned to the tag so it does not drift with `main`:
+
+```bash
+dsh plugin --profile <profile> add 'github:seinan27/dsh-reply-suite#v1.0.0'
+```
+
 Reload or restart after installing, then enable `dsh-reply-suite` on the plugins page. The full bundle enables all three rows; for just one, use the matching single-row zip or disable the other two.
 
 ## Data and API

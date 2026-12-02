@@ -54,5 +54,14 @@
   "peerDependencies": {
     "@deepseek-ai/cordis": "^4.0.2"
   },
-  "dshTarget": "0.2.1-rc.2"
+  "dshTarget": "0.2.1-rc.2",
+  "author": "seinan27",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/seinan27/dsh-reply-suite.git"
+  },
+  "homepage": "https://github.com/seinan27/dsh-reply-suite",
+  "bugs": {
+    "url": "https://github.com/seinan27/dsh-reply-suite/issues"
+  }
 }

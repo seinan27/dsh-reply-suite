@@ -26,7 +26,8 @@
     "icon.svg",
     "LICENSE",
     "README.md",
-    "wordlist.json"
+    "wordlist.json",
+    "README.中文.md"
   ],
   "description": "回复质量套件：回合观测、鱼八股手查、流重复观察与人工历史修复，一个包三行插件。",
   "license": "MIT",

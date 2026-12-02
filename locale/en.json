@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Reply quality suite",
+    "description": "Observes each turn's delivery, thinking-loop signals and reply template evidence, with an optional manual history repair command. Also ships a manual phrase checker and a stream observer. Settings > Reply quality and Settings > Phrase check.",
+    "detail": "docs/DETAIL.md"
+  }
+}

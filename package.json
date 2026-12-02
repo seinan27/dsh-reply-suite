@@ -1,0 +1,58 @@
+{
+  "name": "@local/dsh-reply-suite",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "./lib/index.js",
+  "scripts": {
+    "test": "node --test bench/*.test.mjs test/*.test.mjs"
+  },
+  "exports": {
+    ".": "./lib/index.js",
+    "./yubagu": "./lib/yubagu.js",
+    "./loop-guard": "./lib/loop-guard.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "lib/**/*.js",
+    "bench",
+    "test",
+    "docs",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "LICENSE",
+    "README.md",
+    "wordlist.json"
+  ],
+  "description": "回复质量套件：回合观测、鱼八股手查、流重复观察与人工历史修复，一个包三行插件。",
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "reply-quality",
+    "reasoning-loop",
+    "chinese"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-runtime",
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-settings-plugins"
+      ]
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.2"
+  },
+  "dshTarget": "0.2.1-rc.2"
+}

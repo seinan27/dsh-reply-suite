@@ -1,0 +1,12 @@
+# runtime data (personal logs, wordlist, ledger)
+data/
+# release artifacts
+*.zip
+dist/
+# dependencies
+node_modules/
+# local scratch
+*.tmp
+*.bak
+*.bak-*
+wordlist.json

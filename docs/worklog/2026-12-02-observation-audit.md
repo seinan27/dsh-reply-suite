@@ -130,3 +130,20 @@ node bench/check-chat-reference.mjs F:/DSH/out/tmp/2026-12-01/corpus-lines.txt
 产物在 `F:\DSH\out\发布\dsh-reply-suite\`。每个变体在本目录跑过 `bench/*.test.mjs test/*.test.mjs`：full/observer 36 项、yubagu/loop-guard 35 项，全过。`wordlist.json` 换成通用示例词表；`test/match.test.mjs` 改为内联测试词表，不再依赖生产词表的具体条目。
 
 已知取舍：单行包仍带完整 `lib/`（三行代码都在），只是 patch 与界面按变体裁剪；装单行后再改成整包，只需换 `cordis.patch.yml`。
+
+## 2026-12-02 成品化
+
+补齐发布件，包现在可以直接发：
+
+- `LICENSE`：MIT。
+- `locale/zh.json`、`locale/en.json`：`meta.title` / `meta.description` / `meta.detail`，插件管理器与详情页读得到。
+- `icon.svg`：36×36 气泡加三条梯度线，无文字。
+- `docs/DETAIL.md` + `docs/preview.svg`：640×300 无文字插图（对话与量表），供详情页单图展示。
+- `install.cmd` / `install.sh`：探测 DSH 安装目录后 `dsh plugin --profile desktop add link:<本目录>`；失败时回落到"应用内插件页添加本地目录"。
+- `package.json`：新增 `license`、`keywords`、`./locale/*.json`、`./icon` 导出；`files` 补 `test`、`docs`、`locale`、`icon.svg`、`LICENSE`、安装脚本。
+- `.gitignore`：排除 `data/`、`*.zip`、`node_modules/`、`*.bak-*`、本机 `wordlist.json`。
+- 本地 git 仓库 `main` 分支，44 个文件纳入版本控制；本机词表与历史 `.bak` 已移到 `C:\DSH备份\reply-suite\personal\`，不进仓库。
+
+发布 zip 重建为四个变体（`F:\DSH\out\发布\dsh-reply-suite\`）：full / observer / yubagu / loop-guard，每个都带 locale、图标、详情页和安装脚本；四个变体各自跑 `bench/*.test.mjs test/*.test.mjs`，36/36、36/36、35/35、35/35 全过。
+
+已知局限：`install.cmd` 依赖桌面版 CLI 可用；桌面 profile 由 Electron 管理时可能拒绝命令行安装，脚本会提示改用应用内插件页。locale 与详情页的实际渲染没有在用户窗口里点开验证。

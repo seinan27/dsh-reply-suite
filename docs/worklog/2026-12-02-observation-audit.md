@@ -147,3 +147,13 @@ node bench/check-chat-reference.mjs F:/DSH/out/tmp/2026-12-01/corpus-lines.txt
 发布 zip 重建为四个变体（`F:\DSH\out\发布\dsh-reply-suite\`）：full / observer / yubagu / loop-guard，每个都带 locale、图标、详情页和安装脚本；四个变体各自跑 `bench/*.test.mjs test/*.test.mjs`，36/36、36/36、35/35、35/35 全过。
 
 已知局限：`install.cmd` 依赖桌面版 CLI 可用；桌面 profile 由 Electron 管理时可能拒绝命令行安装，脚本会提示改用应用内插件页。locale 与详情页的实际渲染没有在用户窗口里点开验证。
+
+## 2026-12-02 发布上线
+
+- 仓库：https://github.com/seinan27/dsh-reply-suite（公开，MIT，main）
+- Release：v1.0.0「1.0.0 — 回复质量套件」，Latest，已发布
+- 资产四个，全部 `uploaded`：`dsh-reply-suite-1.0.0-full.zip` / `-observer.zip` / `-yubagu.zip` / `-loopguard.zip`
+- 正文已注明：loop-guard 变体文件名是 `dsh-reply-suite-1.0.0-loopguard.zip`（去掉连字符）。原因：GitHub 对之前失败上传留下的同名占位持续报「already exists」，改名绕过；API 与下载链接均确认其余三个正常。
+- 页面 Assets 计数曾显示 6，API 只返回 4，属页面缓存；以 API 的 `state: uploaded` 为准。
+
+交接与执行：发布由另一会话（session-d71e3ca9）建仓库、发 Release、传前三个资产；该会话在补第四个资产时反复自催促并停住，loop-guard 由本会话接手——Edge 里直接选改名件上传、在 Release 正文补文件名、保存并线上核验。未使用任何 API token（本机没有 gh 登录，也没有 GITHUB_TOKEN）。
